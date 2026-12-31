@@ -194,6 +194,10 @@ Run only the package-related feature tests:
 php artisan test tests/Feature/MoonShineRegisterTest.php
 ```
 
+## Support
+
+If this package saves you time, you can say thank you via [GitHub Sponsors](https://github.com/sponsors/SchilinskiAlexander). I am saving up for a sailing catamaran. ⛵
+
 ## License
 
 The MIT License.

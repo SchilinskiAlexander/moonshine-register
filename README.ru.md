@@ -194,6 +194,10 @@ php artisan test
 php artisan test tests/Feature/MoonShineRegisterTest.php
 ```
 
+## Поддержать проект
+
+Если этот пакет экономит вам время, вы можете сказать спасибо через [GitHub Sponsors](https://github.com/sponsors/SchilinskiAlexander). Я коплю на парусный катамаран. ⛵
+
 ## Лицензия
 
 MIT License.

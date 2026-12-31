@@ -194,6 +194,10 @@ Nur die Feature-Tests für dieses Package ausführen:
 php artisan test tests/Feature/MoonShineRegisterTest.php
 ```
 
+## Unterstützen
+
+Wenn dir dieses Paket Zeit spart, kannst du dich über [GitHub Sponsors](https://github.com/sponsors/SchilinskiAlexander) bedanken. Ich spare auf einen Segelkatamaran. ⛵
+
 ## Lizenz
 
 MIT License.
